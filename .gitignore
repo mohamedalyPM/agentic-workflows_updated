@@ -1,0 +1,10 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# macOS cruft
+.DS_Store
+
+# Secrets
+starter/phase_1/tests/.env
