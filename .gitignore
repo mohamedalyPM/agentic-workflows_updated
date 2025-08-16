@@ -8,3 +8,22 @@ __pycache__/
 
 # Secrets
 starter/phase_1/tests/.env
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtualenvs
+.venv/
+venv/
+
+# Env files / secrets
+.env
+.env.*
+starter/phase_1/tests/.env
+starter/phase_2/.env
+
+# OS / editor
+.DS_Store
+.vscode/
